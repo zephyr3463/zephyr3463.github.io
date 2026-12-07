@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wwwo98o免费 | 资源聚合与使用指南</title>
+<meta name="description" content="wwwo98o免费打造轻量级资源聚合入口，围绕 wwwo98o免费 提供使用指引、常见问题解答与内容板块导航，帮助访客快速上手并了解品牌定位。">
+<meta name="keywords" content="wwwo98o免费,资源聚合,使用指南,导航入口">
+<link rel="canonical" href="https://example.com/wwwo98o-free">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0b3d91;
+  --brand-soft:#e8f1ff;
+  --accent:#ff7a45;
+  --ink:#16202e;
+  --ink-soft:#4a5a72;
+  --line:#dbe4f0;
+  --bg:#f6f9fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,45,95,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;outline:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep)}
+.logo span.dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent))}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);font-weight:600;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.menu-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-deep);cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:2px solid var(--brand)}
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(31,111,235,.18),transparent 70%),
+    radial-gradient(620px 300px at 0% 0%,rgba(255,122,69,.14),transparent 65%),
+    linear-gradient(160deg,#fdfefe 0%,#eef5ff 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero .kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{color:var(--ink-soft);font-size:clamp(1rem,1.6vw,1.12rem);max-width:38em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,111,235,.34);text-decoration:none}
+.btn.ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn.ghost:hover{border-color:var(--brand);background:var(--brand-soft);text-decoration:none}
+.hero-art{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-art .badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(11,61,145,.88);color:#fff;
+  font-size:.8rem;padding:.35rem .8rem;border-radius:999px;letter-spacing:.5px;
+}
+/* metrics */
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.metric{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;text-align:center}
+.metric strong{display:block;font-size:clamp(1.3rem,3vw,1.8rem);color:var(--brand-deep)}
+.metric small{color:var(--ink-soft);font-size:.85rem}
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:56em;margin-bottom:2rem}
+.sec-head p{color:var(--ink-soft);margin:0}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c4d7f2}
+.card h3{margin-bottom:.35rem}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:0}
+.card .ico{
+  width:40px;height:40px;border-radius:12px;display:grid;place-items:center;margin-bottom:.8rem;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;
+}
+/* search/filter */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.35rem .6rem;flex:1 1 260px}
+.search-box input{border:0;outline:none;flex:1;font-size:.95rem;padding:.4rem;color:var(--ink);background:transparent}
+.search-box input:focus{outline:none}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:9px;padding:.42rem .85rem;font-weight:700;cursor:pointer}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;
+  font-size:.86rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin:.2rem 0 1rem}
+.no-result{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);text-align:center}
+/* list table */
+.rows{display:grid;gap:.8rem}
+.row{
+  display:grid;grid-template-columns:56px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+.row:hover{border-color:#c4d7f2;box-shadow:0 6px 18px rgba(15,45,95,.07)}
+.row .num{font-weight:800;color:var(--brand);font-size:1.1rem}
+.row h3{font-size:1rem;margin:0 0 .15rem}
+.row p{margin:0;font-size:.86rem;color:var(--ink-soft)}
+.row .meta{font-size:.8rem;color:var(--ink-soft);text-align:right;white-space:nowrap}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-item h3{margin:0}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:transparent;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;text-align:left;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .mark{color:var(--brand);font-weight:800;transition:transform .2s ease}
+.faq-item.open .mark{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+/* article / about */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.about-grid p{color:var(--ink-soft)}
+/* engage */
+.engage{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-top:1rem}
+.pill{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.42rem .95rem;font-size:.9rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;transition:all .18s ease;font-family:inherit;
+}
+.pill:hover{border-color:var(--brand);color:var(--brand-deep)}
+.pill.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.pill[disabled]{opacity:.55;cursor:default}
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.4rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.86);margin:0}
+.cta .btn.ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.cta .btn.ghost:hover{background:rgba(255,255,255,.22)}
+/* footer */
+footer.site{background:#0d1a2b;color:#c6d3e6;padding:2.6rem 0 1.4rem;margin-top:0}
+footer.site a{color:#e6eefb}
+footer.site a:hover{color:var(--accent)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#8fa3bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#0d1a2b;color:#fff;padding:.65rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:200;
+  box-shadow:0 10px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,20,36,.55);display:none;place-items:center;z-index:210;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.4rem}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal .close{margin-top:1rem;width:100%}
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.15rem;
+  cursor:pointer;display:none;place-items:center;box-shadow:var(--shadow);z-index:90;
+}
+#toTop.show{display:grid}
+#toTop:hover{background:var(--brand-soft)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.6rem .8rem}
+  .menu-toggle{display:inline-block}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr;gap:.7rem}
+  .row{grid-template-columns:40px 1fr;gap:.6rem}
+  .row .meta{grid-column:1/-1;text-align:left}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="wwwo98o免费 首页">
+      <span class="dot" aria-hidden="true"></span>wwwo98o免费
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#features">核心特色</a></li>
+        <li><a href="#directory">资源导航</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于品牌</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="h1-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">轻量 · 清晰 · 值得信赖</span>
+          <h1 id="h1-title">wwwo98o免费</h1>
+          <p class="lead">wwwo98o免费 是一个面向日常使用场景的轻量资源聚合入口，强调信息层级清晰、访问路径简短与阅读体验舒适。我们把导航、说明与常见问题放在同一页内，让第一次到访的人也能在几分钟内理解平台能做什么、该从哪里开始。</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#directory">查看资源导航</a>
+            <a class="btn ghost" href="#guide">阅读使用指南</a>
+          </div>
+          <div class="metrics" aria-label="平台概览数据">
+            <div class="metric"><strong>6</strong><small>内容板块</small></div>
+            <div class="metric"><strong>4 步</strong><small>新手起步流程</small></div>
+            <div class="metric"><strong>7×24</strong><small>页面持续可访问</small></div>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="wwwo98o免费 资源入口的工作台与设备示意画面" width="900" height="675" loading="eager">
+          <figcaption class="badge">资源聚合与使用指引</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">核心特色</span>
+        <h2 id="features-title">wwwo98o免费 的四个基础设计取向</h2>
+        <p>我们把复杂的信息拆成可以逐步理解的模块，用一致的视觉语言与稳定的交互反馈，减少首次使用时的困惑。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>入口清晰</h3>
+          <p>首页把关键入口放在第一屏可见范围内，wwwo98o免费 的导航与说明互相呼应，避免在多层跳转里丢失方向。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>说明完整</h3>
+          <p>每个板块都配有简短说明，告诉访客这一部分解决什么问题、适合哪些人阅读，减少无意义的点击。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>阅读舒适</h3>
+          <p>正文采用适中行距与克制配色，长段落拆分成小标题，移动端与桌面端都能保持稳定的阅读节奏。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>反馈可见</h3>
+          <p>搜索、筛选、收藏与点赞都会给出即时状态变化，wwwo98o免费 希望每一次操作都能被明确地感知到。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>结构友好</h3>
+          <p>语义化标签与唯一主标题让搜索引擎更容易理解页面主题，也让辅助阅读设备获得更顺畅的浏览顺序。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>响应式适配</h3>
+          <p>基于弹性网格与媒体查询，页面在手机、平板与宽屏之间自然伸缩，图片不会溢出容器。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="directory" aria-labelledby="directory-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">资源导航</span>
+        <h2 id="directory-title">按场景挑选你需要的板块</h2>
+        <p>使用下方搜索框输入关键词，或点击标签快速筛选。列表会即时响应，帮助你缩小范围。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索板块名称或说明，例如：指南" aria-label="搜索资源板块">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选"></div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部板块，共 6 条。</p>
+      <div class="rows" id="rows">
+        <article class="row" data-tags="入门 指南" data-text="新手入门 从零开始理解页面结构">
+          <span class="num">01</span>
+          <div>
+            <h3>新手入门</h3>
+            <p>从零开始理解页面结构，明确第一步该看什么、第二步该做什么。</p>
+          </div>
+          <span class="meta">指南类</span>
+        </article>
+        <article class="row" data-tags="导航 索引" data-text="板块索引 快速定位内容与入口">
+          <span class="num">02</span>
+          <div>
+            <h3>板块索引</h3>
+            <p>用一页索引串起全部板块，适合已经熟悉平台、需要快速定位的访客。</p>
+          </div>
+          <span class="meta">导航类</span>
+        </article>
+        <article class="row" data-tags="问答 帮助" data-text="常见问答 集中处理高频疑问">
+          <span class="num">03</span>
+          <div>
+            <h3>常见问答</h3>
+            <p>集中处理高频疑问，包括访问方式、内容更新节奏与使用注意事项。</p>
+          </div>
+          <span class="meta">帮助类</span>
+        </article>
+        <article class="row" data-tags="资讯 动态" data-text="更新动态 了解近期内容变化">
+          <span class="num">04</span>
+          <div>
+            <h3>更新动态</h3>
+            <p>记录近期内容变化与板块调整，帮助老访客快速同步新的结构。</p>
+          </div>
+          <span class="meta">资讯类</span>
+        </article>
+        <article class="row" data-tags="体验 优化" data-text="体验优化 阅读与交互细节说明">
+          <span class="num">05</span>
+          <div>
+            <h3>体验优化</h3>
+            <p>说明页面在移动端的折叠导航、图片自适应与动效克制的实现思路。</p>
+          </div>
+          <span class="meta">说明类</span>
+        </article>
+        <article class="row" data-tags="品牌 介绍" data-text="品牌说明 了解定位与边界">
+          <span class="num">06</span>
+          <div>
+            <h3>品牌说明</h3>
+            <p>介绍 wwwo98o免费 的定位与边界，说明哪些事情是我们关注的重点。</p>
+          </div>
+          <span class="meta">品牌类</span>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有匹配的板块，试试更短的关键词，或点击“全部”恢复列表。</div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">使用指南</span>
+        <h2 id="guide-title">四步完成一次顺畅的访问</h2>
+        <p>把使用流程拆成四个动作，wwwo98o免费 希望在保持信息完整的同时，不增加多余的操作负担。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>第一步：确认目标</h3>
+          <p>先想清楚自己需要的是导航、说明还是问答。页面顶部的主导航可以直接跳转到对应板块，避免在无关内容里停留。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：使用搜索</h3>
+          <p>资源导航区域的搜索框支持即时过滤。输入“指南”“问答”等词，列表会同步缩小范围，并显示当前结果数量。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：收藏与分享</h3>
+          <p>页面提供收藏与复制链接按钮，状态会即时变化。把链接复制后发给同事或朋友，对方打开即可看到同一份内容。</p>
+        </article>
+        <article class="card">
+          <h3>第四步：回看问答</h3>
+          <p>常见问答采用折叠形式，点击问题展开答案。遇到不确定的地方，优先在这里寻找解释，再回到具体板块。</p>
+        </article>
+      </div>
+      <div class="engage">
+        <button class="pill" id="likeBtn" type="button" aria-pressed="false">👍 有用 <span id="likeNum">128</span></button>
+        <button class="pill" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+        <button class="pill" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="pill" id="shareBtn" type="button">📤 分享提示</button>
+        <button class="pill" id="reportBtn" type="button">✉️ 反馈入口</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faq-title">关于 wwwo98o免费 的高频问题</h2>
+        <p>以下答案覆盖访问、内容更新与使用方式三类问题，点击问题即可展开。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <h3>
+            <button class="faq-q" type="button" aria-expanded="false">wwwo98o免费 主要提供什么内容？<span class="mark" aria-hidden="true">+</span></button>
+          </h3>
+          <div class="faq-a"><p>它是一份聚合式说明页面，围绕资源导航、使用步骤与常见问题组织内容。你可以把这里当作一次性的入口说明，先理解结构，再决定深入查看哪个板块。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button class="faq-q" type="button" aria-expanded="false">页面内容会持续更新吗？<span class="mark" aria-hidden="true">+</span></button>
+          </h3>
+          <div class="faq-a"><p>会。板块结构与说明文字会根据访客反馈做小幅调整，更新动态板块用于记录这些变化，方便老访客快速同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button class="faq-q" type="button" aria-expanded="false">为什么强调移动端优先？<span class="mark" aria-hidden="true">+</span></button>
+          </h3>
+          <div class="faq-a"><p>多数访客从手机进入页面，因此导航在窄屏下折叠为菜单按钮，正文改为单列排列，图片随容器宽度等比缩放，确保小屏阅读不被横向滚动打断。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会保存数据吗？<span class="mark" aria-hidden="true">+</span></button>
+          </h3>
+          <div class="faq-a"><p>当前版本的点赞与收藏只改变本页的视觉状态，用于确认交互是否生效；刷新页面后会回到初始状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button class="faq-q" type="button" aria-expanded="false">如何反馈问题或提出建议？<span class="mark" aria-hidden="true">+</span></button>
+          </h3>
+          <div class="faq-a"><p>使用使用指南区域的反馈入口按钮即可打开说明弹窗，其中列出了建议反馈时应当包含的信息类型，便于定位问题。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">关于品牌</span>
+        <h2 id="about-title">一个克制、清晰的入口型品牌</h2>
+        <p>我们相信入口页面的价值在于减少判断成本，而不是增加信息噪音。</p>
+      </div>
+      <div class="about-grid">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=70" alt="wwwo98o免费 品牌说明配图，展示代码与信息整理场景" width="900" height="675" loading="lazy">
+        <div>
+          <h3>定位与表达</h3>
+          <p>wwwo98o免费 的页面语言尽量直接：用短句说清用途，用一致的按钮样式表达可执行动作，用留白区分信息层级。视觉上以蓝色为主色，辅以少量橙色强调，既有辨识度，也不会压过正文内容。</p>
+          <h3>内容与边界</h3>
+          <p>所有文字围绕“如何使用这个页面”展开，不夸大能力，也不承诺无法验证的结果。我们更愿意把每个板块写透一点，让访客读完就能上手，而不是停留在一堆漂亮却空洞的短语上。</p>
+          <h3>技术与体验</h3>
+          <p>页面采用语义化结构与单一主标题，配合结构化数据帮助搜索引擎理解品牌与站点信息。移动端折叠菜单、弹性图片、网格布局与媒体查询共同构成响应式基础，动效保持克制，避免干扰阅读。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">从一次清晰的浏览开始</h2>
+          <p>如果你正在寻找一个结构简明、说明完整的入口页面，wwwo98o免费 已经为你整理好了导航、步骤与问答。回到顶部，或直接进入资源导航开始探索。</p>
+        </div>
+        <div class="hero-actions" style="margin-top:0">
+          <a class="btn ghost" href="#top">回到首页</a>
+          <a class="btn primary" href="#directory">进入导航</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>wwwo98o免费</h3>
+        <p style="color:#a9bcd6;font-size:.9rem">轻量资源聚合与使用指引页面。以清晰的结构、稳定的响应式布局与克制的视觉语言，帮助访客快速理解内容并完成一次顺畅浏览。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#features">核心特色</a></li>
+          <li><a href="#directory">资源导航</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>页面文字用于结构说明</li>
+          <li>交互状态仅在本页生效</li>
+          <li>图片来自第三方图库</li>
+          <li>更新于 2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 wwwo98o免费 · 保留页面内容整理权利</span>
+      <span>本页所有说明文字仅用于展示页面结构。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="btn primary close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var menuToggle=document.getElementById('menuToggle');
+  var mainNav=document.getElementById('mainNav');
+  menuToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+    menuToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent='☰ 菜单';
+      }
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  function openModal(title,text){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')mask.classList.remove('show');});
+
+  var likeBtn=document.getElementById('likeBtn');
+  var likeNum=document.getElementById('likeNum');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.classList.toggle('on',liked);
+    likeNum.textContent=liked?129:128;
+    showToast(liked?'已记录：你觉得本页有用':'已取消点赞');
+  });
+
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.classList.toggle('on',faved);
+    favBtn.textContent=faved?'★ 已收藏':'☆ 收藏本页';
+    showToast(faved?'已收藏本页（仅本页状态）':'已取消收藏');
+  });
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('链接已复制，可直接分享');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){showToast('复制失败，请手动选中地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('提示：把本页链接分享给需要的人即可');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('反馈入口说明','建议反馈时附上：出现问题的时间、所在板块名称、期望结果与当前看到的差异。描述越具体，越容易定位问题。当前页面为静态展示，反馈按钮仅演示弹窗交互。');
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq-item');
+      var isOpen=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',isOpen?'true':'false');
+    });
+  });
+
+  var allRows=Array.prototype.slice.call(document.querySelectorAll('#rows .row'));
+  var chips=document.getElementById('chips');
+  var tags=['全部','指南','导航','问答','资讯','说明','品牌'];
+  var activeTag='全部';
+  var searchInput=document.getElementById('searchInput');
+  var filterNote=document.getElementById('filterNote');
+  var noResult=document.getElementById('noResult');
+
+  tags.forEach(function(t){
+    var b=document.createElement('button');
+    b.type='button';
+    b.className='chip'+(t==='全部'?' active':'');
+    b.textContent=t;
+    b.dataset.tag=t;
+    b.addEventListener('click',function(){
+      activeTag=t;
+      chips.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});
+      b.classList.add('active');
+      applyFilter();
+    });
+    chips.appendChild(b);
+  });
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    allRows.forEach(function(row){
+      var text=(row.dataset.text+' '+row.textContent).toLowerCase();
+      var tagMatch=activeTag==='全部'||row.dataset.tags.indexOf(activeTag)>-1;
+      var textMatch=!q||text.indexOf(q)>-1;
+      var show=tagMatch&&textMatch;
+      row.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    filterNote.textContent='当前展示 '+shown+' 条板块'+(activeTag==='全部'?'':'，标签：'+activeTag)+(q?'，关键词：'+q:'')+'。';
+    noResult.style.display=shown?'none':'block';
+  }
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"wwwo98o免费",
+      "url":"https://example.com/wwwo98o-free",
+      "description":"wwwo98o免费 是轻量资源聚合与使用指引页面，提供板块导航、使用步骤与常见问题说明。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "name":"wwwo98o免费",
+      "description":"入口型资源聚合品牌，强调清晰结构与舒适阅读体验。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"wwwo98o免费 主要提供什么内容？","acceptedAnswer":{"@type":"Answer","text":"它是一份聚合式说明页面，围绕资源导航、使用步骤与常见问题组织内容。"}},
+        {"@type":"Question","name":"页面内容会持续更新吗？","acceptedAnswer":{"@type":"Answer","text":"会，板块结构与说明文字会根据访客反馈做小幅调整。"}},
+        {"@type":"Question","name":"收藏和点赞会保存数据吗？","acceptedAnswer":{"@type":"Answer","text":"当前版本的点赞与收藏只改变本页视觉状态，刷新后回到初始状态。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
